@@ -1,0 +1,64 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\InventoryLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00970780-5370-4A7D-B2CC-692A906013EC}|InventoryLib\\InventoryLib.csproj|c:\\users\\user\\desktop\\inventorylib\\inventorylib\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00970780-5370-4A7D-B2CC-692A906013EC}|InventoryLib\\InventoryLib.csproj|solutionrelative:inventorylib\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00970780-5370-4A7D-B2CC-692A906013EC}|InventoryLib\\InventoryLib.csproj|C:\\Users\\User\\Desktop\\InventoryLib\\inventorylib\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00970780-5370-4A7D-B2CC-692A906013EC}|InventoryLib\\InventoryLib.csproj|solutionrelative:inventorylib\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\InventoryLib\\InventoryLib\\Produto.cs",
+              "RelativeDocumentMoniker": "InventoryLib\\Produto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\InventoryLib\\InventoryLib\\Produto.cs",
+              "RelativeToolTip": "InventoryLib\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:09:47.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\InventoryLib\\InventoryLib\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "InventoryLib\\InventoryManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\InventoryLib\\InventoryLib\\InventoryManager.cs*",
+              "RelativeToolTip": "InventoryLib\\InventoryManager.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T03:09:48.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1379,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
